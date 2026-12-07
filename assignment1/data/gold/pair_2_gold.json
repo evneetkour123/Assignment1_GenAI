@@ -1,0 +1,27 @@
+{
+  "pair_id": "kour-pair2",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Attention is Not Explanation",
+    "authors": [
+      "Sarthak Jain",
+      "Byron C. Wallace"
+    ],
+    "year": 2019,
+    "doi_or_url": "https://doi.org/10.18653/v1/N19-1357"
+  },
+  "paper_b": {
+    "title": "Attention is Not Not Explanation",
+    "authors": [
+      "Sarah Wiegreffe",
+      "Yuval Pinter"
+    ],
+    "year": 2019,
+    "doi_or_url": "https://doi.org/10.18653/v1/D19-1002"
+  },
+  "conflicting_claim": "Neural attention weights provide faithful explanations for model predictions.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Section 3 & Section 4, Figures 2-4 (Jain & Wallace, 2019): Shows that learned attention weights correlate poorly with gradient-based feature importance and that adversarial attention distributions can yield identical predictions.",
+  "evidence_b": "Section 3 & Section 4, Tables 1-3 (Wiegreffe & Pinter, 2019): Demonstrates that Jain & Wallace's adversarial attention distributions are found via post-hoc optimization detached from the trained model and fail consistency tests when evaluated as an end-to-end training diagnostic.",
+  "explanation": "Jain & Wallace conclude that attention does not explain predictions because counterfactual attention maps can produce the same output. Wiegreffe & Pinter refute this conclusion on methodological grounds, showing that post-hoc adversarial search creates implausible attention weights that are not learned by the model itself, and that under proper diagnostic protocols attention can serve as a valid explanation."
+}

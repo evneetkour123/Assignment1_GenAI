@@ -1,0 +1,62 @@
+[
+  {
+    "pair_id": "kour-pair1",
+    "strategy": "zero_shot",
+    "model": "gemini-2.5-flash",
+    "prediction": {
+      "conflicting_claim": "Complex deep learning and Transformer models outperform simple linear or tree-based models on time series forecasting.",
+      "conflict_type": "contradictory_results",
+      "explanation": "Paper A shows that simple Gradient Boosted Regression Trees outperform deep learning forecasting models, while Paper B shows that a one-layer linear model (LTSF-Linear) outperforms Transformer-based forecasting models by 20-50%. Both papers challenge the claim that deep neural architectures are superior for time series forecasting."
+    }
+  },
+  {
+    "pair_id": "kour-pair1",
+    "strategy": "structured_few_shot",
+    "model": "gemini-2.5-flash",
+    "prediction": {
+      "conflicting_claim": "Complex Transformer and deep learning architectures improve multivariate time series forecasting over simple baselines.",
+      "conflict_type": "replication_failure",
+      "explanation": "Prior deep learning forecasting literature claimed substantial gains over classical models, but Paper A (using GBRT) and Paper B (using one-layer LTSF-Linear) fail to reproduce those gains against properly configured simple baselines. Paper B further attributes this failure to permutation-invariant self-attention losing temporal ordering."
+    }
+  },
+  {
+    "pair_id": "kour-pair2",
+    "strategy": "zero_shot",
+    "model": "gemini-2.5-flash",
+    "prediction": {
+      "conflicting_claim": "Neural attention weights provide meaningful and faithful explanations for NLP model predictions.",
+      "conflict_type": "contradictory_results",
+      "explanation": "Paper A argues that attention weights do not provide meaningful explanations because they fail to correlate with gradient importance and allow alternative attention distributions with identical predictions. Paper B counters that attention can still serve as an explanation and that Paper A's tests do not disprove its usefulness."
+    }
+  },
+  {
+    "pair_id": "kour-pair2",
+    "strategy": "structured_few_shot",
+    "model": "gemini-2.5-flash",
+    "prediction": {
+      "conflicting_claim": "Neural attention weights provide faithful explanations for NLP model predictions.",
+      "conflict_type": "methodological_disagreement",
+      "explanation": "Paper A concludes that attention is not an explanation based on post-hoc adversarial attention distributions and gradient correlations. Paper B demonstrates a methodological flaw in that evaluation, showing that post-hoc adversarial distributions are detached from the trained model and proposing four diagnostic tests under which attention remains valid."
+    }
+  },
+  {
+    "pair_id": "kour-pair3",
+    "strategy": "zero_shot",
+    "model": "gemini-2.5-flash",
+    "prediction": {
+      "conflicting_claim": "Large language models exhibit sharp, unpredictable emergent abilities as model scale increases.",
+      "conflict_type": "definition_scope_mismatch",
+      "explanation": "Paper A defines emergent abilities as sharp, unpredictable capabilities appearing suddenly at larger model scales. Paper B shows that these sudden jumps are artifacts of discontinuous or nonlinear evaluation metrics, and that smooth, continuous metrics reveal gradual and predictable scaling."
+    }
+  },
+  {
+    "pair_id": "kour-pair3",
+    "strategy": "structured_few_shot",
+    "model": "gemini-2.5-flash",
+    "prediction": {
+      "conflicting_claim": "Large language models exhibit sharp, unpredictable phase transitions ('emergent abilities') with scale.",
+      "conflict_type": "definition_scope_mismatch",
+      "explanation": "Paper A characterizes emergent abilities through sudden performance jumps on discrete task metrics as parameter count increases. Paper B shows that this apparent emergence stems from metric definition choices\u2014nonlinear or discontinuous metrics create sharp thresholds, whereas continuous metrics yield smooth, predictable scaling curves."
+    }
+  }
+]

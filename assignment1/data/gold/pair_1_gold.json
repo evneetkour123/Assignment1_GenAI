@@ -1,0 +1,31 @@
+{
+  "pair_id": "kour-pair1",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Do We Really Need Deep Learning Models for Time Series Forecasting?",
+    "authors": [
+      "Shereen Elsayed",
+      "Daniela Thyssens",
+      "Ahmed Rashed",
+      "Lars Schmidt-Thieme"
+    ],
+    "year": 2021,
+    "doi_or_url": "https://arxiv.org/abs/2101.02118"
+  },
+  "paper_b": {
+    "title": "Are Transformers Effective for Time Series Forecasting?",
+    "authors": [
+      "Ailing Zeng",
+      "Muxi Chen",
+      "Lei Zhang",
+      "Qiang Xu"
+    ],
+    "year": 2023,
+    "doi_or_url": "https://doi.org/10.1609/aaai.v37i9.26317"
+  },
+  "conflicting_claim": "Complex Transformer architectures outperform simple linear and gradient-boosted baselines on long-term multivariate time-series forecasting.",
+  "conflict_type": "replication_failure",
+  "evidence_a": "Section 4 & Table 2 (Elsayed et al., 2021): Demonstrates that properly tuned Gradient Boosted Regression Trees (GBRT) outperform state-of-the-art deep learning forecasting architectures across standard multivariate benchmarks.",
+  "evidence_b": "Section 4, Table 2 & Section 5 (Zeng et al., 2023): Shows that an embarrassingly simple one-layer linear model (LTSF-Linear / DLinear / NLinear) outperforms all evaluated Transformer baselines (Informer, Autoformer, FEDformer) by 20% to 50% across nine benchmarks, and proves that permutation-invariant self-attention loses temporal ordering.",
+  "explanation": "While prior Transformer forecasting papers claimed substantial improvements over classical baselines, both Elsayed et al. (2021) and Zeng et al. (2023) fail to reproduce that advantage against properly configured linear and tree baselines. Specifically, Zeng et al. show that simple linear layers beat complex Transformers by 20-50% because self-attention is permutation-invariant and destroys temporal order information."
+}

@@ -1,0 +1,42 @@
+{
+  "pair_id": "kour-pair3",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Emergent Abilities of Large Language Models",
+    "authors": [
+      "Jason Wei",
+      "Yi Tay",
+      "Rishi Bommasani",
+      "Colin Raffel",
+      "Barret Zoph",
+      "Sebastian Borgeaud",
+      "Dani Yogatama",
+      "Maarten Bosma",
+      "Denny Zhou",
+      "Donald Metzler",
+      "Ed H. Chi",
+      "Tatsunori Hashimoto",
+      "Oriol Vinyals",
+      "Percy Liang",
+      "Jeff Dean",
+      "William Fedus"
+    ],
+    "year": 2022,
+    "doi_or_url": "https://openreview.net/forum?id=yzkSU5zdwD"
+  },
+  "paper_b": {
+    "title": "Are Emergent Abilities of Large Language Models a Mirage?",
+    "authors": [
+      "Rylan Schaeffer",
+      "Brando Miranda",
+      "Sanmi Koyejo"
+    ],
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2304.15004"
+  },
+  "conflicting_claim": "Large language models exhibit sharp, unpredictable phase transitions ('emergent abilities') as model scale increases.",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "Section 2, Figure 2 & Appendix D (Wei et al., 2022): Reports near-random accuracy up to a critical parameter threshold followed by sudden sharp jumps on BIG-Bench tasks such as multi-digit arithmetic and word unscrambling.",
+  "evidence_b": "Section 2 & Section 3, Figures 2-4 (Schaeffer et al., 2023): Shows that replacing discontinuous, nonlinear metrics (exact-match accuracy, multiple-choice grade) with smooth, continuous metrics (token edit distance, Brier score) turns sharp jumps into smooth, predictable scaling curves.",
+  "explanation": "Wei et al. define emergence via sharp jumps in task accuracy across scale, whereas Schaeffer et al. demonstrate that these apparent discontinuities are an artifact of metric choice and resolution. When evaluated with continuous metrics rather than discontinuous exact-match thresholds, performance scales smoothly and predictably."
+}
